@@ -1,0 +1,15 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Radiobutton">
+<g id="&#240;&#159;&#147;&#141;Icon">
+</g>
+<g id="Object">
+<mask id="mask0_0_183" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="10" y="10" width="20" height="20">
+<path id="&#240;&#159;&#147;&#141;Icon_2" d="M20 10C14.48 10 10 14.48 10 20C10 25.52 14.48 30 20 30C25.52 30 30 25.52 30 20C30 14.48 25.52 10 20 10ZM20 28C15.58 28 12 24.42 12 20C12 15.58 15.58 12 20 12C24.42 12 28 15.58 28 20C28 24.42 24.42 28 20 28ZM25 20C25 22.7614 22.7614 25 20 25C17.2386 25 15 22.7614 15 20C15 17.2386 17.2386 15 20 15C22.7614 15 25 17.2386 25 20Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</mask>
+<g mask="url(#mask0_0_183)">
+<rect id="&#240;&#159;&#142;&#168; Color" x="8" y="8" width="24" height="24" fill="#53A089"/>
+</g>
+</g>
+<path id="&#240;&#159;&#146;&#161;States" d="M20 40C31.0457 40 40 31.0457 40 20C40 8.9543 31.0457 0 20 0C8.9543 0 0 8.9543 0 20C0 31.0457 8.9543 40 20 40Z" fill-rule="evenodd" clip-rule="evenodd" fill="#53A089" fill-opacity="0.37"/>
+</g>
+</svg>

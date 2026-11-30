@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+    --color-main: #1c1c1c;
+    --color-card: #2b2b2b;
+    --color-row: #404040;
+    --color-accent: #57a38d;
+    --color-accent-dark: #53a089;
+    --color-badge: #4cb8a8;
+    --color-muted: #b8b8b8;
+    --font-onest: "Onest", sans-serif;
+    --font-roboto: "Roboto", sans-serif;
+    --font-unbounded: "Unbounded", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  background-color: #1c1c1c;
+  color: #fff;
+  font-family: "Onest", sans-serif;
+}
+
+.wrapper {
+  max-width: 1192px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.section-title {
+  font-family: "Unbounded", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+@media (min-width: 1024px) {
+  .section-title {
+    line-height: 20px;
+  }
+}
+
+.equipment li::before {
+    content: "•";
+    display: inline-block;
+    margin-right: 0.2rem;
+}
+
+.scroll-x {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.scroll-x::-webkit-scrollbar {
+  display: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #57a38d;
+  outline-offset: 2px;
+}
